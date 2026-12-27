@@ -1,0 +1,21 @@
+{
+  "name": "docuflow-ai",
+  "version": "1.0.0",
+  "description": "",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "python -m unittest discover -s tests",
+    "build": "esbuild client.jsx --bundle --minify --outfile=web/bundle.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

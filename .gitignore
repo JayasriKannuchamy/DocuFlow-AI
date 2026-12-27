@@ -1,0 +1,12 @@
+.venv/
+data/
+*.db*
+*.sqlite*
+__pycache__/
+*.pyc
+.env*
+node_modules/
+uploads/
+exports/
+*.log
+.DS_Store
